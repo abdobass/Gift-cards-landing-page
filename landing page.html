@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Free Gift Cards | Claim Yours Today</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet" />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: #f6f9fc;
+      color: #333;
+      line-height: 1.6;
+    }
+    header {
+      background: linear-gradient(135deg, #ff5e62, #ff9966);
+      color: white;
+      padding: 60px 20px;
+      text-align: center;
+    }
+    header h1 {
+      font-size: 2.8rem;
+      margin-bottom: 20px;
+      animation: slideIn 1s ease forwards;
+    }
+    header p {
+      font-size: 1.2rem;
+      max-width: 600px;
+      margin: auto;
+    }
+    .cta-form {
+      margin-top: 30px;
+    }
+    input[type="email"] {
+      padding: 15px;
+      width: 250px;
+      max-width: 90%;
+      border: none;
+      border-radius: 6px 0 0 6px;
+      outline: none;
+      font-size: 1rem;
+    }
+    button.cta-btn {
+      padding: 15px 25px;
+      background: white;
+      color: #ff5e62;
+      font-weight: 600;
+      border: none;
+      border-radius: 0 6px 6px 0;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    button.cta-btn:hover {
+      background: #ffe7e9;
+    }
+
+    section {
+      padding: 60px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    .features, .testimonials {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+      margin-top: 40px;
+    }
+
+    .feature, .testimonial {
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+      transition: 0.3s;
+    }
+
+    .feature h3 {
+      color: #ff5e62;
+      margin-bottom: 10px;
+    }
+
+    .faq {
+      margin-top: 50px;
+    }
+
+    .faq h2 { margin-bottom: 20px; }
+
+    .faq-item { margin-bottom: 15px; }
+
+    .faq-item strong {
+      display: block;
+      color: #ff5e62;
+    }
+
+    footer {
+      background: #333;
+      color: white;
+      text-align: center;
+      padding: 30px 20px;
+    }
+
+    @keyframes slideIn {
+      from { transform: translateY(-50px); opacity: 0; }
+      to   { transform: translateY(0); opacity: 1; }
+    }
+
+    @media (max-width: 600px) {
+      header h1 { font-size: 2rem; }
+      input[type="email"], button.cta-btn {
+        width: 100%;
+        border-radius: 6px;
+        display: block;
+        margin: 10px auto;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Claim Your Free Gift Card Today!</h1>
+    <p>Get access to limited-time gift card offers. 100% Free – No Catch!</p>
+    <form class="cta-form" onsubmit="return redirectToOffer(event)">
+      <input type="email" id="userEmail" required placeholder="Enter your email" />
+      <button type="submit" class="cta-btn">🎁 Claim Gift</button>
+    </form>
+  </header>
+
+  <section>
+    <h2 style="text-align:center;">Why Choose Our Gift Cards?</h2>
+    <div class="features">
+      <div class="feature">
+        <h3>✅ Trusted Rewards</h3>
+        <p>We partner with verified vendors to deliver real gift cards safely and instantly.</p>
+      </div>
+      <div class="feature">
+        <h3>⚡ Instant Access</h3>
+        <p>No long surveys or waiting times. Claim your gift in just a few clicks.</p>
+      </div>
+      <div class="feature">
+        <h3>🎯 Multiple Brands</h3>
+        <p>Amazon, Google Play, Netflix, Roblox, iTunes, Xbox, and more.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2 style="text-align:center;">What Others Are Saying</h2>
+    <div class="testimonials">
+      <div class="testimonial">
+        <p>"I actually received a $25 Amazon card. Amazing!"</p>
+        <small>– Sarah M.</small>
+      </div>
+      <div class="testimonial">
+        <p>"Got my Google Play code in under 5 minutes."</p>
+        <small>– Jason R.</small>
+      </div>
+      <div class="testimonial">
+        <p>"Legit site! Thanks for the free Roblox card."</p>
+        <small>– Emily T.</small>
+      </div>
+    </div>
+  </section>
+
+  <section class="faq">
+    <h2>FAQs</h2>
+    <div class="faq-item">
+      <strong>Is this really free?</strong>
+      <p>Yes! No payment or credit card needed.</p>
+    </div>
+    <div class="faq-item">
+      <strong>How long does it take?</strong>
+      <p>Less than 3 minutes to claim and receive your card.</p>
+    </div>
+    <div class="faq-item">
+      <strong>Which countries are supported?</strong>
+      <p>Gift cards are available for US, UK, CA, and more.</p>
+    </div>
+  </section>
+
+  <footer>
+    &copy; 2025 FreeGiftDeals | All Rights Reserved
+  </footer>
+
+  <script>
+    function redirectToOffer(e) {
+      e.preventDefault();
+      const email = document.getElementById("userEmail").value;
+      if (email) {
+        // Here you can save the email using an API or service (like Google Sheets or Mailchimp)
+        // Then redirect to OGAds offer
+        window.location.href = "https://singingfiles.com/show.php?l=0&u=2424679&id=68831"; // REPLACE with your real link
+      }
+    }
+  </script>
+</body>
+</html>
